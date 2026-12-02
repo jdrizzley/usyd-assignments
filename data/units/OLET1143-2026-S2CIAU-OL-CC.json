@@ -1,0 +1,17 @@
+{
+ "code": "OLET1143",
+ "name": "We can’t load your page at the moment",
+ "availability": "2026-S2CIAU-OL-CC",
+ "session": "S2CIAU",
+ "sessionLabel": "Intensive July - August, 2026",
+ "mode": "Online",
+ "location": "Camperdown/Darlington, Sydney",
+ "censusDate": null,
+ "sourceUrl": "https://www.sydney.edu.au/units/OLET1143/2026-S2CIAU-OL-CC",
+ "scrapedAt": "2026-12-02T17:21:33Z",
+ "assessments": [],
+ "parseWarnings": [
+  "session heading not found",
+  "assessment table not found"
+ ]
+}

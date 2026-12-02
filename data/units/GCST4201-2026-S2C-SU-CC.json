@@ -1,33 +1,17 @@
 {
  "code": "GCST4201",
- "name": "Cultural Studies Thesis 1",
+ "name": "We can’t load your page at the moment",
  "availability": "2026-S2C-SU-CC",
  "session": "S2C",
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GCST4201/2026-S2C-SU-CC",
- "scrapedAt": "2026-12-01T09:18:38Z",
- "assessments": [
-  {
-   "id": "GCST4201-2026-S2C-SU-CC-0",
-   "name": "Honours thesis research",
-   "description": "Regular meetings with a supervisor approved by the Honours Coordinator will guide your progress. You will develop a plan for researching and writing the thesis.",
-   "type": "Dissertation or thesis",
-   "weight": 100,
-   "weightRaw": "100%",
-   "week": null,
-   "dateKind": "unparsed",
-   "dueDate": null,
-   "dueTime": null,
-   "timeAssumed": false,
-   "closingDate": null,
-   "length": "Progress towards thesis.",
-   "aiPolicy": "AI allowed",
-   "earlyFeedback": false,
-   "dueRaw": "Ongoing"
-  }
- ],
- "parseWarnings": []
+ "scrapedAt": "2026-12-02T16:09:27Z",
+ "assessments": [],
+ "parseWarnings": [
+  "session heading not found",
+  "assessment table not found"
+ ]
 }
