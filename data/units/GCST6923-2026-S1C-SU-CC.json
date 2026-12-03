@@ -1,17 +1,33 @@
 {
  "code": "GCST6923",
- "name": "We can’t load your page at the moment",
+ "name": "Dissertation Part 2",
  "availability": "2026-S1C-SU-CC",
  "session": "S1C",
- "sessionLabel": "Semester 1 2026 Departmental Permission",
+ "sessionLabel": "Semester 1, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": null,
+ "censusDate": "2026-03-31",
  "sourceUrl": "https://www.sydney.edu.au/units/GCST6923/2026-S1C-SU-CC",
- "scrapedAt": "2026-12-02T16:10:56Z",
- "assessments": [],
- "parseWarnings": [
-  "session heading not found",
-  "assessment table not found"
- ]
+ "scrapedAt": "2026-12-03T20:25:42Z",
+ "assessments": [
+  {
+   "id": "GCST6923-2026-S1C-SU-CC-0",
+   "name": "Dissertation",
+   "description": "Dissertation due on the last day of the exam period",
+   "type": "Dissertation or thesis",
+   "weight": 100,
+   "weightRaw": "100%",
+   "week": null,
+   "dateKind": "absolute",
+   "dueDate": "2026-06-20",
+   "dueTime": "23:59",
+   "timeAssumed": false,
+   "closingDate": null,
+   "length": "15,000 words",
+   "aiPolicy": "AI allowed",
+   "earlyFeedback": false,
+   "dueRaw": "Formal exam period Due date : 20 Jun 2026 at 23:59"
+  }
+ ],
+ "parseWarnings": []
 }
