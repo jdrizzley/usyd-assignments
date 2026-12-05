@@ -14,7 +14,7 @@
     "12": "2026-05-18",
     "13": "2026-05-25",
     "confidence": "inferred",
-    "samples": 6652,
+    "samples": 6650,
     "observedWeeks": [
       1,
       2,
@@ -134,7 +134,7 @@
     "12": "2026-03-30",
     "13": "2026-04-06",
     "confidence": "low",
-    "samples": 116,
+    "samples": 118,
     "observedWeeks": [
       1,
       2,
@@ -234,7 +234,7 @@
     "12": "2026-05-18",
     "13": "2026-06-29",
     "confidence": "low",
-    "samples": 49,
+    "samples": 51,
     "observedWeeks": [
       1,
       2,
@@ -459,7 +459,7 @@
     "12": "2026-10-26",
     "13": "2026-11-02",
     "confidence": "inferred",
-    "samples": 6783,
+    "samples": 6775,
     "observedWeeks": [
       1,
       2,
@@ -553,7 +553,7 @@
     "12": "2026-10-26",
     "13": "2026-11-02",
     "confidence": "low",
-    "samples": 60,
+    "samples": 61,
     "observedWeeks": [
       1,
       2,
@@ -620,7 +620,7 @@
     "12": "2026-10-26",
     "13": "2026-11-02",
     "confidence": "low",
-    "samples": 83,
+    "samples": 74,
     "observedWeeks": [
       1,
       2,
