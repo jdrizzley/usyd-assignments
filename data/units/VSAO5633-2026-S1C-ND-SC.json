@@ -1,0 +1,17 @@
+{
+ "code": "VSAO5633",
+ "name": "We can’t load your page at the moment",
+ "availability": "2026-S1C-ND-SC",
+ "session": "S1C",
+ "sessionLabel": "Semester 1, 2026",
+ "mode": "Normal day",
+ "location": "Sydney",
+ "censusDate": null,
+ "sourceUrl": "https://www.sydney.edu.au/units/VSAO5633/2026-S1C-ND-SC",
+ "scrapedAt": "2026-12-12T12:28:30Z",
+ "assessments": [],
+ "parseWarnings": [
+  "session heading not found",
+  "assessment table not found"
+ ]
+}
