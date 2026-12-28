@@ -14,7 +14,7 @@
     "12": "2026-05-18",
     "13": "2026-05-25",
     "confidence": "inferred",
-    "samples": 6684,
+    "samples": 6673,
     "observedWeeks": [
       1,
       2,
@@ -391,7 +391,7 @@
     "12": "2026-05-18",
     "13": "2026-05-25",
     "confidence": "low",
-    "samples": 90,
+    "samples": 89,
     "observedWeeks": [
       1,
       2,
@@ -459,7 +459,7 @@
     "12": "2026-10-26",
     "13": "2026-11-02",
     "confidence": "inferred",
-    "samples": 6785,
+    "samples": 6794,
     "observedWeeks": [
       1,
       2,
@@ -519,7 +519,7 @@
     "12": "2026-09-07",
     "13": "2026-09-14",
     "confidence": "low",
-    "samples": 123,
+    "samples": 121,
     "observedWeeks": [
       1,
       2,
