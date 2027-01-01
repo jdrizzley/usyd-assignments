@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-23",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/ENGG5217/2026-S1CIJA-PP-CC",
- "scrapedAt": "2026-12-31T01:19:03Z",
+ "scrapedAt": "2027-01-01T00:07:35Z",
  "assessments": [
   {
    "id": "ENGG5217-2026-S1CIJA-PP-CC-0",

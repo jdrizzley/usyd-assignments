@@ -6,9 +6,9 @@
  "sessionLabel": "Nutrition and Dietetics Placement Session 2, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/NTDT5612/2026-S2CNDP-PP-CC",
- "scrapedAt": "2026-12-31T02:36:07Z",
+ "scrapedAt": "2027-01-01T01:24:44Z",
  "assessments": [
   {
    "id": "NTDT5612-2026-S2CNDP-PP-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2b, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6953/2026-S2CRB-BM-CC",
- "scrapedAt": "2026-12-31T02:12:39Z",
+ "scrapedAt": "2027-01-01T01:01:28Z",
  "assessments": [
   {
    "id": "LAWS6953-2026-S2CRB-BM-CC-0",

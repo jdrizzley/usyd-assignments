@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/INDH5221/2026-S2CIAU-OL-CC",
- "scrapedAt": "2026-12-31T01:49:01Z",
+ "scrapedAt": "2027-01-01T00:37:39Z",
  "assessments": [
   {
    "id": "INDH5221-2026-S2CIAU-OL-CC-0",

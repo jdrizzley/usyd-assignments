@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Online",
  "location": "Western Clinical School, Westmead",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GMED5002/2026-S1C-OL-WN",
- "scrapedAt": "2026-12-31T01:37:14Z",
+ "scrapedAt": "2027-01-01T00:25:50Z",
  "assessments": [
   {
    "id": "GMED5002-2026-S1C-OL-WN-0",

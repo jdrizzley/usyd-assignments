@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PHAR4100/2026-S1CIFE-BM-CC",
- "scrapedAt": "2026-12-31T02:54:43Z",
+ "scrapedAt": "2027-01-01T01:43:18Z",
  "assessments": [
   {
    "id": "PHAR4100-2026-S1CIFE-BM-CC-0",

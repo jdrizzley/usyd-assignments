@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive September - October, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/INDH5224/2026-S2CIOC-OL-CC",
- "scrapedAt": "2026-12-31T01:49:05Z",
+ "scrapedAt": "2027-01-01T00:37:42Z",
  "assessments": [
   {
    "id": "INDH5224-2026-S2CIOC-OL-CC-0",

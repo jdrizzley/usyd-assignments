@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6182/2026-S1C-SU-CC",
- "scrapedAt": "2026-12-31T02:09:53Z",
+ "scrapedAt": "2027-01-01T00:58:41Z",
  "assessments": [
   {
    "id": "LAWS6182-2026-S1C-SU-CC-0",

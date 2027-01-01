@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive October - November, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-11-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SMBA6105/2026-S2CINO-BM-CR",
- "scrapedAt": "2026-12-31T03:23:09Z",
+ "scrapedAt": "2027-01-01T02:11:47Z",
  "assessments": [
   {
    "id": "SMBA6105-2026-S2CINO-BM-CR-0",

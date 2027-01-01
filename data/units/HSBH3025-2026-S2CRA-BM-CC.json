@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2a, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/HSBH3025/2026-S2CRA-BM-CC",
- "scrapedAt": "2026-12-31T01:43:53Z",
+ "scrapedAt": "2027-01-01T00:32:26Z",
  "assessments": [
   {
    "id": "HSBH3025-2026-S2CRA-BM-CC-0",

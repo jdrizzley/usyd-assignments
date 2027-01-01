@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1a, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-13",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6363/2026-S1CRA-BM-CC",
- "scrapedAt": "2026-12-31T02:11:27Z",
+ "scrapedAt": "2027-01-01T01:00:15Z",
  "assessments": [
   {
    "id": "LAWS6363-2026-S1CRA-BM-CC-0",

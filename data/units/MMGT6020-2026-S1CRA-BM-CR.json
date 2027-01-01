@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1a, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-03-13",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MMGT6020/2026-S1CRA-BM-CR",
- "scrapedAt": "2026-12-31T02:29:21Z",
+ "scrapedAt": "2027-01-01T01:18:08Z",
  "assessments": [
   {
    "id": "MMGT6020-2026-S1CRA-BM-CR-0",

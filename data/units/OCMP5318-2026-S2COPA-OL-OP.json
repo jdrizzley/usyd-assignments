@@ -6,9 +6,9 @@
  "sessionLabel": "PG Online Session 2A, 2026",
  "mode": "Online",
  "location": "Online Program",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OCMP5318/2026-S2COPA-OL-OP",
- "scrapedAt": "2026-12-31T02:42:29Z",
+ "scrapedAt": "2027-01-01T01:31:04Z",
  "assessments": [
   {
    "id": "OCMP5318-2026-S2COPA-OL-OP-0",

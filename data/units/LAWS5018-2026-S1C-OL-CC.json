@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS5018/2026-S1C-OL-CC",
- "scrapedAt": "2026-12-31T02:05:31Z",
+ "scrapedAt": "2027-01-01T00:54:18Z",
  "assessments": [
   {
    "id": "LAWS5018-2026-S1C-OL-CC-0",

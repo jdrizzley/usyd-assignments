@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OCCP5239/2026-S2CIAU-PP-CC",
- "scrapedAt": "2026-12-31T02:41:39Z",
+ "scrapedAt": "2027-01-01T01:30:15Z",
  "assessments": [
   {
    "id": "OCCP5239-2026-S2CIAU-PP-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Westmead, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SCDL3992/2026-S2C-SU-WC",
- "scrapedAt": "2026-12-31T03:15:04Z",
+ "scrapedAt": "2027-01-01T02:03:41Z",
  "assessments": [
   {
    "id": "SCDL3992-2026-S2C-SU-WC-0",

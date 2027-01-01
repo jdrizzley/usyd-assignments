@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MKTG3400/2026-S1CIFE-BM-CC",
- "scrapedAt": "2026-12-31T02:28:15Z",
+ "scrapedAt": "2027-01-01T01:17:02Z",
  "assessments": [
   {
    "id": "MKTG3400-2026-S1CIFE-BM-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive March - April, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-04-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6059/2026-S1CIAP-BM-CC",
- "scrapedAt": "2026-12-31T02:08:53Z",
+ "scrapedAt": "2027-01-01T00:57:41Z",
  "assessments": [
   {
    "id": "LAWS6059-2026-S1CIAP-BM-CC-0",

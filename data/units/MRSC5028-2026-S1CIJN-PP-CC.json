@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive May - June, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-06-05",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MRSC5028/2026-S1CIJN-PP-CC",
- "scrapedAt": "2026-12-31T02:29:51Z",
+ "scrapedAt": "2027-01-01T01:18:38Z",
  "assessments": [
   {
    "id": "MRSC5028-2026-S1CIJN-PP-CC-0",

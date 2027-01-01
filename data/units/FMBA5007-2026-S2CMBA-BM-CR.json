@@ -6,9 +6,9 @@
  "sessionLabel": "MBA Session 2, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-09-18",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/FMBA5007/2026-S2CMBA-BM-CR",
- "scrapedAt": "2026-12-31T01:30:55Z",
+ "scrapedAt": "2027-01-01T00:19:29Z",
  "assessments": [
   {
    "id": "FMBA5007-2026-S2CMBA-BM-CR-0",

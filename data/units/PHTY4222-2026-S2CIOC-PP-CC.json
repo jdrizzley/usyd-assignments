@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive September - October, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PHTY4222/2026-S2CIOC-PP-CC",
- "scrapedAt": "2026-12-31T02:59:55Z",
+ "scrapedAt": "2027-01-01T01:48:33Z",
  "assessments": [
   {
    "id": "PHTY4222-2026-S2CIOC-PP-CC-0",

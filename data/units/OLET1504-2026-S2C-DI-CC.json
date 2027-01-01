@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Distance education/intensive on campus",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OLET1504/2026-S2C-DI-CC",
- "scrapedAt": "2026-12-31T02:45:21Z",
+ "scrapedAt": "2027-01-01T01:33:55Z",
  "assessments": [
   {
    "id": "OLET1504-2026-S2C-DI-CC-0",

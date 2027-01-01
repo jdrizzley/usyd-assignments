@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GEOL4107/2026-S2C-SU-CC",
- "scrapedAt": "2026-12-31T01:34:58Z",
+ "scrapedAt": "2027-01-01T00:23:33Z",
  "assessments": [
   {
    "id": "GEOL4107-2026-S2C-SU-CC-0",

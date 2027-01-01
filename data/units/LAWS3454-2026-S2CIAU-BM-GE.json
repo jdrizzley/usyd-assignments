@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Block mode",
  "location": "Germany",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS3454/2026-S2CIAU-BM-GE",
- "scrapedAt": "2026-12-31T02:03:10Z",
+ "scrapedAt": "2027-01-01T00:51:55Z",
  "assessments": [
   {
    "id": "LAWS3454-2026-S2CIAU-BM-GE-0",

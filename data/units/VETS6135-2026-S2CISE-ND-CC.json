@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive August - September, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-09-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6135/2026-S2CISE-ND-CC",
- "scrapedAt": "2026-12-31T03:32:25Z",
+ "scrapedAt": "2027-01-01T02:20:55Z",
  "assessments": [
   {
    "id": "VETS6135-2026-S2CISE-ND-CC-0",

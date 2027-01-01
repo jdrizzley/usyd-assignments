@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/FINC3400/2026-S2CIJL-BM-CC",
- "scrapedAt": "2026-12-31T01:29:57Z",
+ "scrapedAt": "2027-01-01T00:18:34Z",
  "assessments": [
   {
    "id": "FINC3400-2026-S2CIJL-BM-CC-0",

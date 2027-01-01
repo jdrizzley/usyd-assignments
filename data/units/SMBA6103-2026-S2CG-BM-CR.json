@@ -6,9 +6,9 @@
  "sessionLabel": "Session 2 Early Census, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-08-14",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SMBA6103/2026-S2CG-BM-CR",
- "scrapedAt": "2026-12-31T03:23:05Z",
+ "scrapedAt": "2027-01-01T02:11:42Z",
  "assessments": [
   {
    "id": "SMBA6103-2026-S2CG-BM-CR-0",

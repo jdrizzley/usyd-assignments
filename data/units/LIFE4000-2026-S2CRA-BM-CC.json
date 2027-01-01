@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2a, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LIFE4000/2026-S2CRA-BM-CC",
- "scrapedAt": "2026-12-31T02:13:05Z",
+ "scrapedAt": "2027-01-01T01:01:54Z",
  "assessments": [
   {
    "id": "LIFE4000-2026-S2CRA-BM-CC-0",

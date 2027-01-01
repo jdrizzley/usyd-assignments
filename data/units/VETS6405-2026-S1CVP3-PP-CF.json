@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1 DVM Placement Rotation 3, 2026",
  "mode": "Professional practice",
  "location": "Camden, Sydney",
- "censusDate": "2026-03-27",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6405/2026-S1CVP3-PP-CF",
- "scrapedAt": "2026-12-31T03:34:27Z",
+ "scrapedAt": "2027-01-01T02:23:02Z",
  "assessments": [
   {
    "id": "VETS6405-2026-S1CVP3-PP-CF-0",

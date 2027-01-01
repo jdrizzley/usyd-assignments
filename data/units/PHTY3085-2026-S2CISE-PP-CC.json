@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive August - September, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-09-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PHTY3085/2026-S2CISE-PP-CC",
- "scrapedAt": "2026-12-31T02:59:41Z",
+ "scrapedAt": "2027-01-01T01:48:19Z",
  "assessments": [
   {
    "id": "PHTY3085-2026-S2CISE-PP-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/FMBA5009/2026-S2CIJL-BM-CR",
- "scrapedAt": "2026-12-31T01:30:59Z",
+ "scrapedAt": "2027-01-01T00:19:33Z",
  "assessments": [
   {
    "id": "FMBA5009-2026-S2CIJL-BM-CR-0",

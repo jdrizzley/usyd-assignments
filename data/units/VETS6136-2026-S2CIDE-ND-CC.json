@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive November - December, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-12-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6136/2026-S2CIDE-ND-CC",
- "scrapedAt": "2026-12-31T03:32:26Z",
+ "scrapedAt": "2027-01-01T02:20:51Z",
  "assessments": [
   {
    "id": "VETS6136-2026-S2CIDE-ND-CC-0",

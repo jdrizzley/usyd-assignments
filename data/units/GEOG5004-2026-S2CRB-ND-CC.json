@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2b, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GEOG5004/2026-S2CRB-ND-CC",
- "scrapedAt": "2026-12-31T01:34:48Z",
+ "scrapedAt": "2027-01-01T00:23:24Z",
  "assessments": [
   {
    "id": "GEOG5004-2026-S2CRB-ND-CC-0",

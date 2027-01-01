@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive May - June, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-06-05",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6133/2026-S1CIJN-ND-CC",
- "scrapedAt": "2026-12-31T03:32:08Z",
+ "scrapedAt": "2027-01-01T02:20:38Z",
  "assessments": [
   {
    "id": "VETS6133-2026-S1CIJN-ND-CC-0",

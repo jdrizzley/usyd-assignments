@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/JAZZ4238/2026-S2C-ND-SC",
- "scrapedAt": "2026-12-31T01:58:29Z",
+ "scrapedAt": "2027-01-01T00:47:15Z",
  "assessments": [
   {
    "id": "JAZZ4238-2026-S2C-ND-SC-0",

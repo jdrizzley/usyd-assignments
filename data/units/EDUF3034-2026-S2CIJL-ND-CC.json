@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/EDUF3034/2026-S2CIJL-ND-CC",
- "scrapedAt": "2026-12-31T01:11:33Z",
+ "scrapedAt": "2027-01-01T00:00:06Z",
  "assessments": [
   {
    "id": "EDUF3034-2026-S2CIJL-ND-CC-0",

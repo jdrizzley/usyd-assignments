@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:42:32Z",
+  "generatedAt": "2027-01-01T02:31:11Z",
   "targetYear": 2026,
   "targetSessions": [
     "S1C",
@@ -45,29 +45,29 @@
     "S2CVP6"
   ],
   "unitsDiscovered": 7618,
-  "unitsWithCurrentOutline": 6491,
-  "assessmentsTotal": 31018,
-  "assessmentsWithAbsoluteDate": 17432,
+  "unitsWithCurrentOutline": 6511,
+  "assessmentsTotal": 31112,
+  "assessmentsWithAbsoluteDate": 17418,
   "scraperVersion": "1.0.0",
-  "errors": 6,
+  "errors": 8,
   "partialRun": false,
-  "unitsScrapedThisRun": 6491,
+  "unitsScrapedThisRun": 6511,
   "unitsKeptFromPreviousRun": 0,
   "stats": {
     "unitsDiscovered": 7618,
     "landingPages404": 0,
     "landingPagesFailed": 0,
-    "availabilitiesFound": 6491,
-    "outlineFetchAttempts": 6491,
+    "availabilitiesFound": 6511,
+    "outlineFetchAttempts": 6511,
     "outlineFetchFailures": 0,
     "outlinesNotPublished": 0,
-    "unitsWithCurrentOutline": 6491,
-    "unitsWithZeroAssessments": 6
+    "unitsWithCurrentOutline": 6511,
+    "unitsWithZeroAssessments": 8
   },
   "fetch": {
-    "requests": 14126,
+    "requests": 14155,
     "cacheHits": 0,
     "robotsSkipped": 0
   },
-  "durationSeconds": 14157
+  "durationSeconds": 14537
 }

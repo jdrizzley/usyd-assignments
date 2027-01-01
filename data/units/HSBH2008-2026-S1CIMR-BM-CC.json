@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive February - March, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/HSBH2008/2026-S1CIMR-BM-CC",
- "scrapedAt": "2026-12-31T01:43:19Z",
+ "scrapedAt": "2027-01-01T00:31:51Z",
  "assessments": [
   {
    "id": "HSBH2008-2026-S1CIMR-BM-CC-0",

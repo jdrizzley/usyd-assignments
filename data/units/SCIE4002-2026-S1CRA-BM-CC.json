@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1a, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-13",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SCIE4002/2026-S1CRA-BM-CC",
- "scrapedAt": "2026-12-31T03:15:09Z",
+ "scrapedAt": "2027-01-01T02:03:46Z",
  "assessments": [
   {
    "id": "SCIE4002-2026-S1CRA-BM-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MATH1002/2026-S2C-ND-CC",
- "scrapedAt": "2026-12-31T02:16:03Z",
+ "scrapedAt": "2027-01-01T01:04:52Z",
  "assessments": [
   {
    "id": "MATH1002-2026-S2C-ND-CC-0",

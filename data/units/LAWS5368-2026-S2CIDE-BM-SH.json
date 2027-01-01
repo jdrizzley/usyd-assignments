@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive November - December, 2026",
  "mode": "Block mode",
  "location": "Shanghai",
- "censusDate": "2026-12-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS5368/2026-S2CIDE-BM-SH",
- "scrapedAt": "2026-12-31T02:08:23Z",
+ "scrapedAt": "2027-01-01T00:57:10Z",
  "assessments": [
   {
    "id": "LAWS5368-2026-S2CIDE-BM-SH-0",

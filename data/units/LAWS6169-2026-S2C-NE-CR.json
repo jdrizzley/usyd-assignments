@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal evening",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6169/2026-S2C-NE-CR",
- "scrapedAt": "2026-12-31T02:09:49Z",
+ "scrapedAt": "2027-01-01T00:58:37Z",
  "assessments": [
   {
    "id": "LAWS6169-2026-S2C-NE-CR-0",

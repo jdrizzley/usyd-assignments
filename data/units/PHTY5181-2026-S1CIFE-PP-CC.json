@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PHTY5181/2026-S1CIFE-PP-CC",
- "scrapedAt": "2026-12-31T03:00:04Z",
+ "scrapedAt": "2027-01-01T01:48:44Z",
  "assessments": [
   {
    "id": "PHTY5181-2026-S1CIFE-PP-CC-0",

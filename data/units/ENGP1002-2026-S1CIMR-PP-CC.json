@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive February - March, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/ENGP1002/2026-S1CIMR-PP-CC",
- "scrapedAt": "2026-12-31T01:21:46Z",
+ "scrapedAt": "2027-01-01T00:10:17Z",
  "assessments": [
   {
    "id": "ENGP1002-2026-S1CIMR-PP-CC-0",

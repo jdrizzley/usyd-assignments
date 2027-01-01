@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Kyoto/Tokyo",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS5144/2026-S1CIFE-BM-KT",
- "scrapedAt": "2026-12-31T02:06:35Z",
+ "scrapedAt": "2027-01-01T00:55:23Z",
  "assessments": [
   {
    "id": "LAWS5144-2026-S1CIFE-BM-KT-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive November - December, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-12-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MIBS6005/2026-S2CIDE-BM-CC",
- "scrapedAt": "2026-12-31T02:27:09Z",
+ "scrapedAt": "2027-01-01T01:15:57Z",
  "assessments": [
   {
    "id": "MIBS6005-2026-S2CIDE-BM-CC-0",

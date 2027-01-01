@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MIBS6005/2026-S2CIJL-BM-CC",
- "scrapedAt": "2026-12-31T02:27:11Z",
+ "scrapedAt": "2027-01-01T01:16:00Z",
  "assessments": [
   {
    "id": "MIBS6005-2026-S2CIJL-BM-CC-0",

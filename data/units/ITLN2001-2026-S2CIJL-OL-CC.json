@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/ITLN2001/2026-S2CIJL-OL-CC",
- "scrapedAt": "2026-12-31T01:54:22Z",
+ "scrapedAt": "2027-01-01T00:43:03Z",
  "assessments": [
   {
    "id": "ITLN2001-2026-S2CIJL-OL-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/HPOL5008/2026-S1C-BM-CC",
- "scrapedAt": "2026-12-31T01:41:54Z",
+ "scrapedAt": "2027-01-01T00:30:28Z",
  "assessments": [
   {
    "id": "HPOL5008-2026-S1C-BM-CC-0",

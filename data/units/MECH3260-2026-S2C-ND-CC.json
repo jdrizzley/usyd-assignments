@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MECH3260/2026-S2C-ND-CC",
- "scrapedAt": "2026-12-31T02:21:55Z",
+ "scrapedAt": "2027-01-01T01:10:44Z",
  "assessments": [
   {
    "id": "MECH3260-2026-S2C-ND-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January, 2026",
  "mode": "Block mode",
  "location": "Nepal",
- "censusDate": "2026-01-23",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6974/2026-S1CIJA-BM-NP",
- "scrapedAt": "2026-12-31T02:12:47Z",
+ "scrapedAt": "2027-01-01T01:01:35Z",
  "assessments": [
   {
    "id": "LAWS6974-2026-S1CIJA-BM-NP-0",

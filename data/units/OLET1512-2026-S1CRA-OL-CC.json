@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1a, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-13",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OLET1512/2026-S1CRA-OL-CC",
- "scrapedAt": "2026-12-31T02:45:28Z",
+ "scrapedAt": "2027-01-01T01:34:03Z",
  "assessments": [
   {
    "id": "OLET1512-2026-S1CRA-OL-CC-0",

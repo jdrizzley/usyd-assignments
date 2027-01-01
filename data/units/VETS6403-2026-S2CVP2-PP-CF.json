@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2 DVM Placement Rotation 2, 2026",
  "mode": "Professional practice",
  "location": "Camden, Sydney",
- "censusDate": "2026-08-14",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6403/2026-S2CVP2-PP-CF",
- "scrapedAt": "2026-12-31T03:34:10Z",
+ "scrapedAt": "2027-01-01T02:22:47Z",
  "assessments": [
   {
    "id": "VETS6403-2026-S2CVP2-PP-CF-0",

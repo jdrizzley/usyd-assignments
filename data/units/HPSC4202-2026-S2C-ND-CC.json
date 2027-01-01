@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/HPSC4202/2026-S2C-ND-CC",
- "scrapedAt": "2026-12-31T01:42:50Z",
+ "scrapedAt": "2027-01-01T00:31:23Z",
  "assessments": [
   {
    "id": "HPSC4202-2026-S2C-ND-CC-0",
