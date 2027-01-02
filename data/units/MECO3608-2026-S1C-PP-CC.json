@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MECO3608/2026-S1C-PP-CC",
- "scrapedAt": "2027-01-01T01:12:25Z",
+ "scrapedAt": "2027-01-02T01:09:52Z",
  "assessments": [
   {
    "id": "MECO3608-2026-S1C-PP-CC-0",

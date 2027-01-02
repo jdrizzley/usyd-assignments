@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive April - May, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-05-01",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BACH5321/2026-S1CIMY-OL-CC",
- "scrapedAt": "2026-12-31T22:45:55Z",
+ "scrapedAt": "2027-01-01T22:49:24Z",
  "assessments": [
   {
    "id": "BACH5321-2026-S1CIMY-OL-CC-0",

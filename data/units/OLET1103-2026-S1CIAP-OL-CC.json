@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive March - April, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-04-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OLET1103/2026-S1CIAP-OL-CC",
- "scrapedAt": "2027-01-01T01:33:05Z",
+ "scrapedAt": "2027-01-02T01:30:41Z",
  "assessments": [
   {
    "id": "OLET1103-2026-S1CIAP-OL-CC-0",

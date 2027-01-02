@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Distance education/intensive on campus",
  "location": "Westmead, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CLNP5002/2026-S1C-DI-WC",
- "scrapedAt": "2026-12-31T23:20:32Z",
+ "scrapedAt": "2027-01-01T23:17:58Z",
  "assessments": [
   {
    "id": "CLNP5002-2026-S1C-DI-WC-0",

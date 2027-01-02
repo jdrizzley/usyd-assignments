@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive May - June, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-06-05",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SCWK6950/2026-S1CIJN-BM-CC",
- "scrapedAt": "2027-01-01T02:07:06Z",
+ "scrapedAt": "2027-01-02T02:04:47Z",
  "assessments": [
   {
    "id": "SCWK6950-2026-S1CIJN-BM-CC-0",

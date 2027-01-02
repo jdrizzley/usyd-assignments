@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Surry Hills, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/DENT5171/2026-S2C-ND-CS",
- "scrapedAt": "2026-12-31T23:35:20Z",
+ "scrapedAt": "2027-01-01T23:32:45Z",
  "assessments": [
   {
    "id": "DENT5171-2026-S2C-ND-CS-0",

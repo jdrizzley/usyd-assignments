@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2b, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PHAR3820/2026-S2CRB-ND-CC",
- "scrapedAt": "2027-01-01T01:42:58Z",
+ "scrapedAt": "2027-01-02T01:40:33Z",
  "assessments": [
   {
    "id": "PHAR3820-2026-S2CRB-ND-CC-0",

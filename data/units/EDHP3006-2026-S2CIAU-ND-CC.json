@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/EDHP3006/2026-S2CIAU-ND-CC",
- "scrapedAt": "2026-12-31T23:49:35Z",
+ "scrapedAt": "2027-01-01T23:46:59Z",
  "assessments": [
   {
    "id": "EDHP3006-2026-S2CIAU-ND-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "PG Online Session 2A, 2026",
  "mode": "Online",
  "location": "Online Program",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OSTA5003/2026-S2COPA-OL-OP",
- "scrapedAt": "2027-01-01T01:37:56Z",
+ "scrapedAt": "2027-01-02T01:35:30Z",
  "assessments": [
   {
    "id": "OSTA5003-2026-S2COPA-OL-OP-0",

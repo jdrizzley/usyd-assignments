@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/JCTC1003/2026-S2C-ND-CC",
- "scrapedAt": "2027-01-01T00:47:18Z",
+ "scrapedAt": "2027-01-02T00:44:49Z",
  "assessments": [
   {
    "id": "JCTC1003-2026-S2C-ND-CC-0",

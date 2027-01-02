@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CSYS5051/2026-S2C-SU-CC",
- "scrapedAt": "2026-12-31T23:31:10Z",
+ "scrapedAt": "2027-01-01T23:28:36Z",
  "assessments": [
   {
    "id": "CSYS5051-2026-S2C-SU-CC-0",

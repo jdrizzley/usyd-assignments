@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GCST1601/2026-S1CIFE-BM-CC",
- "scrapedAt": "2027-01-01T00:21:21Z",
+ "scrapedAt": "2027-01-02T00:18:51Z",
  "assessments": [
   {
    "id": "GCST1601-2026-S1CIFE-BM-CC-0",

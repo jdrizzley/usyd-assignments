@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/NANO4103/2026-S2C-SU-CC",
- "scrapedAt": "2027-01-01T01:23:49Z",
+ "scrapedAt": "2027-01-02T01:21:22Z",
  "assessments": [
   {
    "id": "NANO4103-2026-S2C-SU-CC-0",

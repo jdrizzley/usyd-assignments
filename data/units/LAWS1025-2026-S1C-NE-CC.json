@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Normal evening",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS1025/2026-S1C-NE-CC",
- "scrapedAt": "2027-01-01T00:50:26Z",
+ "scrapedAt": "2027-01-02T00:47:56Z",
  "assessments": [
   {
    "id": "LAWS1025-2026-S1C-NE-CC-0",

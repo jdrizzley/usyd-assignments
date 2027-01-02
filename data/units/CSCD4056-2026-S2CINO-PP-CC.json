@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive October - November, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-11-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CSCD4056/2026-S2CINO-PP-CC",
- "scrapedAt": "2026-12-31T23:29:38Z",
+ "scrapedAt": "2027-01-01T23:27:06Z",
  "assessments": [
   {
    "id": "CSCD4056-2026-S2CINO-PP-CC-0",

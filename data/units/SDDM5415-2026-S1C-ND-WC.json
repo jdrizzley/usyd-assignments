@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Normal day",
  "location": "Westmead, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SDDM5415/2026-S1C-ND-WC",
- "scrapedAt": "2027-01-01T02:07:59Z",
+ "scrapedAt": "2027-01-02T02:05:40Z",
  "assessments": [
   {
    "id": "SDDM5415-2026-S1C-ND-WC-0",

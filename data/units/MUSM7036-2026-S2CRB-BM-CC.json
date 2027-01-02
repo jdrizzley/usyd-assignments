@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2b, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MUSM7036/2026-S2CRB-BM-CC",
- "scrapedAt": "2027-01-01T01:23:43Z",
+ "scrapedAt": "2027-01-02T01:21:16Z",
  "assessments": [
   {
    "id": "MUSM7036-2026-S2CRB-BM-CC-0",

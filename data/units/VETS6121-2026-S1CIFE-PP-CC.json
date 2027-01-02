@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6121/2026-S1CIFE-PP-CC",
- "scrapedAt": "2027-01-01T02:19:37Z",
+ "scrapedAt": "2027-01-02T02:17:25Z",
  "assessments": [
   {
    "id": "VETS6121-2026-S1CIFE-PP-CC-0",

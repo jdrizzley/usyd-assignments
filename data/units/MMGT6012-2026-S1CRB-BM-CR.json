@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1b, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-05-01",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MMGT6012/2026-S1CRB-BM-CR",
- "scrapedAt": "2027-01-01T01:17:54Z",
+ "scrapedAt": "2027-01-02T01:15:21Z",
  "assessments": [
   {
    "id": "MMGT6012-2026-S1CRB-BM-CR-0",

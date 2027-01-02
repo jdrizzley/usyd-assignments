@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GRMN1001/2026-S2CIJL-BM-CC",
- "scrapedAt": "2027-01-01T00:29:05Z",
+ "scrapedAt": "2027-01-02T00:26:37Z",
  "assessments": [
   {
    "id": "GRMN1001-2026-S2CIJL-BM-CC-0",

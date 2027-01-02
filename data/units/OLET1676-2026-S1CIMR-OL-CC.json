@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive February - March, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OLET1676/2026-S1CIMR-OL-CC",
- "scrapedAt": "2027-01-01T01:34:54Z",
+ "scrapedAt": "2027-01-02T01:32:26Z",
  "assessments": [
   {
    "id": "OLET1676-2026-S1CIMR-OL-CC-0",

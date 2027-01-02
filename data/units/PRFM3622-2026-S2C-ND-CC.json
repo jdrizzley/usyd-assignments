@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PRFM3622/2026-S2C-ND-CC",
- "scrapedAt": "2027-01-01T01:55:37Z",
+ "scrapedAt": "2027-01-02T01:53:20Z",
  "assessments": [
   {
    "id": "PRFM3622-2026-S2C-ND-CC-0",

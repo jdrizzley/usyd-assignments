@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2a, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BIOS4188/2026-S2CRA-ND-CC",
- "scrapedAt": "2026-12-31T22:51:40Z",
+ "scrapedAt": "2027-01-01T22:55:10Z",
  "assessments": [
   {
    "id": "BIOS4188-2026-S2CRA-ND-CC-0",

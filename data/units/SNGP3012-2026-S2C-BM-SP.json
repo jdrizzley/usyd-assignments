@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Block mode",
  "location": "Singapore",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SNGP3012/2026-S2C-BM-SP",
- "scrapedAt": "2027-01-01T02:12:31Z",
+ "scrapedAt": "2027-01-02T02:10:11Z",
  "assessments": [
   {
    "id": "SNGP3012-2026-S2C-BM-SP-0",

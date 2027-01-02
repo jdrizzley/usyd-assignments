@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SCPU3001/2026-S2CIJL-BM-CC",
- "scrapedAt": "2027-01-01T02:05:11Z",
+ "scrapedAt": "2027-01-02T02:02:52Z",
  "assessments": [
   {
    "id": "SCPU3001-2026-S2CIJL-BM-CC-0",

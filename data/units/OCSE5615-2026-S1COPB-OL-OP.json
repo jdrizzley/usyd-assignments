@@ -6,9 +6,9 @@
  "sessionLabel": "PG Online Session 1B, 2026",
  "mode": "Online",
  "location": "Online Program",
- "censusDate": "2026-05-08",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OCSE5615/2026-S1COPB-OL-OP",
- "scrapedAt": "2027-01-01T01:31:31Z",
+ "scrapedAt": "2027-01-02T01:29:05Z",
  "assessments": [
   {
    "id": "OCSE5615-2026-S1COPB-OL-OP-0",

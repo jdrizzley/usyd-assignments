@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2 DVM Placement Rotation 5, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-11-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6407/2026-S2CVP5-PP-CC",
- "scrapedAt": "2027-01-01T02:23:45Z",
+ "scrapedAt": "2027-01-02T02:21:28Z",
  "assessments": [
   {
    "id": "VETS6407-2026-S2CVP5-PP-CC-0",

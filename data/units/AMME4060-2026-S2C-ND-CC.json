@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/AMME4060/2026-S2C-ND-CC",
- "scrapedAt": "2026-12-31T22:33:34Z",
+ "scrapedAt": "2027-01-01T22:37:05Z",
  "assessments": [
   {
    "id": "AMME4060-2026-S2C-ND-CC-0",

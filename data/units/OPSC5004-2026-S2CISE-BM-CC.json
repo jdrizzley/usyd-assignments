@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive August - September, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-09-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OPSC5004/2026-S2CISE-BM-CC",
- "scrapedAt": "2027-01-01T01:36:39Z",
+ "scrapedAt": "2027-01-02T01:34:13Z",
  "assessments": [
   {
    "id": "OPSC5004-2026-S2CISE-BM-CC-0",

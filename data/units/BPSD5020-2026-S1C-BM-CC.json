@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BPSD5020/2026-S1C-BM-CC",
- "scrapedAt": "2026-12-31T23:00:24Z",
+ "scrapedAt": "2027-01-01T22:58:23Z",
  "assessments": [
   {
    "id": "BPSD5020-2026-S1C-BM-CC-0",

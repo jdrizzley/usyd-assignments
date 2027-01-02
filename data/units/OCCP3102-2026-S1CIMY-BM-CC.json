@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive April - May, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-05-01",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OCCP3102/2026-S1CIMY-BM-CC",
- "scrapedAt": "2027-01-01T01:29:24Z",
+ "scrapedAt": "2027-01-02T01:26:59Z",
  "assessments": [
   {
    "id": "OCCP3102-2026-S1CIMY-BM-CC-0",

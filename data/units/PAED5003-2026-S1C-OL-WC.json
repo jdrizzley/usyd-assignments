@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Online",
  "location": "Westmead, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PAED5003/2026-S1C-OL-WC",
- "scrapedAt": "2027-01-01T01:38:18Z",
+ "scrapedAt": "2027-01-02T01:35:51Z",
  "assessments": [
   {
    "id": "PAED5003-2026-S1C-OL-WC-0",

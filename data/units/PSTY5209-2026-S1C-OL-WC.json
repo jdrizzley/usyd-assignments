@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Online",
  "location": "Westmead, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PSTY5209/2026-S1C-OL-WC",
- "scrapedAt": "2027-01-01T01:56:22Z",
+ "scrapedAt": "2027-01-02T01:54:03Z",
  "assessments": [
   {
    "id": "PSTY5209-2026-S1C-OL-WC-0",

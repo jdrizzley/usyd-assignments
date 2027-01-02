@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2b, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GLOH5124/2026-S2CRB-OL-CC",
- "scrapedAt": "2027-01-01T00:25:21Z",
+ "scrapedAt": "2027-01-02T00:22:54Z",
  "assessments": [
   {
    "id": "GLOH5124-2026-S2CRB-OL-CC-0",

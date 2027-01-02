@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OLET1666/2026-S1CIFE-OL-CC",
- "scrapedAt": "2027-01-01T01:34:42Z",
+ "scrapedAt": "2027-01-02T01:32:16Z",
  "assessments": [
   {
    "id": "OLET1666-2026-S1CIFE-OL-CC-0",

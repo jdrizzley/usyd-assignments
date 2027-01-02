@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive February - March, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SCWK4011/2026-S1CIMR-ND-CC",
- "scrapedAt": "2027-01-01T02:06:10Z",
+ "scrapedAt": "2027-01-02T02:03:51Z",
  "assessments": [
   {
    "id": "SCWK4011-2026-S1CIMR-ND-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/ARHT3683/2026-S1C-ND-CC",
- "scrapedAt": "2026-12-31T22:41:27Z",
+ "scrapedAt": "2027-01-01T22:44:58Z",
  "assessments": [
   {
    "id": "ARHT3683-2026-S1C-ND-CC-0",

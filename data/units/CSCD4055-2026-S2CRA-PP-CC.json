@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2a, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-21",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CSCD4055/2026-S2CRA-PP-CC",
- "scrapedAt": "2026-12-31T23:29:33Z",
+ "scrapedAt": "2027-01-01T23:26:58Z",
  "assessments": [
   {
    "id": "CSCD4055-2026-S2CRA-PP-CC-0",

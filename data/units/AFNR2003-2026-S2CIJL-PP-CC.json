@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/AFNR2003/2026-S2CIJL-PP-CC",
- "scrapedAt": "2026-12-31T22:31:56Z",
+ "scrapedAt": "2027-01-01T22:35:26Z",
  "assessments": [
   {
    "id": "AFNR2003-2026-S2CIJL-PP-CC-0",

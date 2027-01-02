@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1a, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-13",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CSCD5071/2026-S1CRA-BM-CC",
- "scrapedAt": "2026-12-31T23:30:13Z",
+ "scrapedAt": "2027-01-01T23:27:39Z",
  "assessments": [
   {
    "id": "CSCD5071-2026-S1CRA-BM-CC-0",

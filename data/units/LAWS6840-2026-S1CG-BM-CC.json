@@ -6,9 +6,9 @@
  "sessionLabel": "Session 1 Early Census, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-20",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6840/2026-S1CG-BM-CC",
- "scrapedAt": "2027-01-01T01:00:41Z",
+ "scrapedAt": "2027-01-02T00:58:09Z",
  "assessments": [
   {
    "id": "LAWS6840-2026-S1CG-BM-CC-0",

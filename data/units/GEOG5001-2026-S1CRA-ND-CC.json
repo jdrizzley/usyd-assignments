@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1a, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-13",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GEOG5001/2026-S1CRA-ND-CC",
- "scrapedAt": "2027-01-01T00:23:20Z",
+ "scrapedAt": "2027-01-02T00:20:50Z",
  "assessments": [
   {
    "id": "GEOG5001-2026-S1CRA-ND-CC-0",

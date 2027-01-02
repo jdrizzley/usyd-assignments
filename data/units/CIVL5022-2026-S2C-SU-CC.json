@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CIVL5022/2026-S2C-SU-CC",
- "scrapedAt": "2026-12-31T23:17:30Z",
+ "scrapedAt": "2027-01-01T23:15:07Z",
  "assessments": [
   {
    "id": "CIVL5022-2026-S2C-SU-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/GOVT6316/2026-S2CIAU-BM-CC",
- "scrapedAt": "2027-01-01T00:28:07Z",
+ "scrapedAt": "2027-01-02T00:25:38Z",
  "assessments": [
   {
    "id": "GOVT6316-2026-S2CIAU-BM-CC-0",

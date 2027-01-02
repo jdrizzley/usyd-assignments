@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Malaysia",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS3494/2026-S2CIJL-BM-ML",
- "scrapedAt": "2027-01-01T00:52:29Z",
+ "scrapedAt": "2027-01-02T00:49:59Z",
  "assessments": [
   {
    "id": "LAWS3494-2026-S2CIJL-BM-ML-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MCGY3639/2026-S2C-ND-SC",
- "scrapedAt": "2027-01-01T01:08:55Z",
+ "scrapedAt": "2027-01-02T01:06:22Z",
  "assessments": [
   {
    "id": "MCGY3639-2026-S2C-ND-SC-0",

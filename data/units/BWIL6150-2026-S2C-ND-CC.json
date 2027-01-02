@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BWIL6150/2026-S2C-ND-CC",
- "scrapedAt": "2026-12-31T23:06:27Z",
+ "scrapedAt": "2027-01-01T23:04:08Z",
  "assessments": [
   {
    "id": "BWIL6150-2026-S2C-ND-CC-0",

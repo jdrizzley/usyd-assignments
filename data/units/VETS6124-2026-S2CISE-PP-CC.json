@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive August - September, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-09-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6124/2026-S2CISE-PP-CC",
- "scrapedAt": "2027-01-01T02:20:00Z",
+ "scrapedAt": "2027-01-02T02:17:49Z",
  "assessments": [
   {
    "id": "VETS6124-2026-S2CISE-PP-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive September - October, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BWIL6573/2026-S2CIOC-BM-CC",
- "scrapedAt": "2026-12-31T23:06:34Z",
+ "scrapedAt": "2027-01-01T23:04:16Z",
  "assessments": [
   {
    "id": "BWIL6573-2026-S2CIOC-BM-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive April - May, 2026",
  "mode": "Online",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-05-01",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/EMBA6000/2026-S1CIMY-OL-CR",
- "scrapedAt": "2027-01-01T00:05:55Z",
+ "scrapedAt": "2027-01-02T00:03:23Z",
  "assessments": [
   {
    "id": "EMBA6000-2026-S1CIMY-OL-CR-0",

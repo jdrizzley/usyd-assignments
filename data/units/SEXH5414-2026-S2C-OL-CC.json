@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SEXH5414/2026-S2C-OL-CC",
- "scrapedAt": "2027-01-01T02:08:55Z",
+ "scrapedAt": "2027-01-02T02:06:35Z",
  "assessments": [
   {
    "id": "SEXH5414-2026-S2C-OL-CC-0",

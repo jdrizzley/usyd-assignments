@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/EMBA6002/2026-S1C-BM-CR",
- "scrapedAt": "2027-01-01T00:05:59Z",
+ "scrapedAt": "2027-01-02T00:03:27Z",
  "assessments": [
   {
    "id": "EMBA6002-2026-S1C-BM-CR-0",

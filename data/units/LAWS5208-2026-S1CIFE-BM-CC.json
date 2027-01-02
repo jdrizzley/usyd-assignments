@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS5208/2026-S1CIFE-BM-CC",
- "scrapedAt": "2027-01-01T00:56:24Z",
+ "scrapedAt": "2027-01-02T00:53:52Z",
  "assessments": [
   {
    "id": "LAWS5208-2026-S1CIFE-BM-CC-0",

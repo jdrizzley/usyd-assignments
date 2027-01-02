@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal evening",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/EDPA6018/2026-S2C-NE-CC",
- "scrapedAt": "2026-12-31T23:53:45Z",
+ "scrapedAt": "2027-01-01T23:51:10Z",
  "assessments": [
   {
    "id": "EDPA6018-2026-S2C-NE-CC-0",

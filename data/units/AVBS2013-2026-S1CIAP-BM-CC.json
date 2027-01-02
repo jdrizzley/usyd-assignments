@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive March - April, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-04-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/AVBS2013/2026-S1CIAP-BM-CC",
- "scrapedAt": "2026-12-31T22:44:28Z",
+ "scrapedAt": "2027-01-01T22:47:58Z",
  "assessments": [
   {
    "id": "AVBS2013-2026-S1CIAP-BM-CC-0",

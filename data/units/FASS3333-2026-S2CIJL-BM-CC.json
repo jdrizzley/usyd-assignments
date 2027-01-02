@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/FASS3333/2026-S2CIJL-BM-CC",
- "scrapedAt": "2027-01-01T00:16:59Z",
+ "scrapedAt": "2027-01-02T00:14:28Z",
  "assessments": [
   {
    "id": "FASS3333-2026-S2CIJL-BM-CC-0",

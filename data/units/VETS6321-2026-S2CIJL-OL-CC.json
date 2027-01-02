@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/VETS6321/2026-S2CIJL-OL-CC",
- "scrapedAt": "2027-01-01T02:22:12Z",
+ "scrapedAt": "2027-01-02T02:20:02Z",
  "assessments": [],
  "parseWarnings": [
   "assessment table found but no rows parsed"

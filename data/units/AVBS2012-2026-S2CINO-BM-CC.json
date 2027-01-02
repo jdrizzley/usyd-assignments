@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive October - November, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-11-06",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/AVBS2012/2026-S2CINO-BM-CC",
- "scrapedAt": "2026-12-31T22:44:20Z",
+ "scrapedAt": "2027-01-01T22:47:51Z",
  "assessments": [
   {
    "id": "AVBS2012-2026-S2CINO-BM-CC-0",

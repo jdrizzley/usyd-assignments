@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LNGS7529/2026-S2C-SU-CC",
- "scrapedAt": "2027-01-01T01:03:33Z",
+ "scrapedAt": "2027-01-02T01:01:01Z",
  "assessments": [
   {
    "id": "LNGS7529-2026-S2C-SU-CC-0",

@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive June - July, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-07-03",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/ARHT3681/2026-S2CIJL-BM-CC",
- "scrapedAt": "2026-12-31T22:41:24Z",
+ "scrapedAt": "2027-01-01T22:44:54Z",
  "assessments": [
   {
    "id": "ARHT3681-2026-S2CIJL-BM-CC-0",

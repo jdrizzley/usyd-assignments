@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BWIL6260/2026-S1CIFE-BM-CC",
- "scrapedAt": "2026-12-31T23:06:30Z",
+ "scrapedAt": "2027-01-01T23:04:11Z",
  "assessments": [
   {
    "id": "BWIL6260-2026-S1CIFE-BM-CC-0",

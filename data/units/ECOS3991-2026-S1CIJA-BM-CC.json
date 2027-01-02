@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-23",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/ECOS3991/2026-S1CIJA-BM-CC",
- "scrapedAt": "2026-12-31T23:47:37Z",
+ "scrapedAt": "2027-01-01T23:45:03Z",
  "assessments": [
   {
    "id": "ECOS3991-2026-S1CIJA-BM-CC-0",

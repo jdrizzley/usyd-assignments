@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/QBUS6810/2026-S1C-ND-CC",
- "scrapedAt": "2027-01-01T02:01:45Z",
+ "scrapedAt": "2027-01-02T01:59:26Z",
  "assessments": [
   {
    "id": "QBUS6810-2026-S1C-ND-CC-0",

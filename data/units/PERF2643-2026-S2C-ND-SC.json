@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PERF2643/2026-S2C-ND-SC",
- "scrapedAt": "2027-01-01T01:40:29Z",
+ "scrapedAt": "2027-01-02T01:38:02Z",
  "assessments": [
   {
    "id": "PERF2643-2026-S2C-ND-SC-0",

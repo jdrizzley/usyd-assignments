@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Online",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/PHAR7123/2026-S1C-OL-CC",
- "scrapedAt": "2027-01-01T01:44:45Z",
+ "scrapedAt": "2027-01-02T01:42:19Z",
  "assessments": [
   {
    "id": "PHAR7123-2026-S1C-OL-CC-0",

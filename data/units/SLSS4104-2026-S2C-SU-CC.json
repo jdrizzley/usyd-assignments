@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SLSS4104/2026-S2C-SU-CC",
- "scrapedAt": "2027-01-01T02:11:12Z",
+ "scrapedAt": "2027-01-02T02:08:51Z",
  "assessments": [
   {
    "id": "SLSS4104-2026-S2C-SU-CC-0",

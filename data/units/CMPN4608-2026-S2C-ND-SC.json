@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CMPN4608/2026-S2C-ND-SC",
- "scrapedAt": "2026-12-31T23:22:34Z",
+ "scrapedAt": "2027-01-01T23:19:58Z",
  "assessments": [
   {
    "id": "CMPN4608-2026-S2C-ND-SC-0",

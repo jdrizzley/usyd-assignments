@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1, 2026",
  "mode": "Supervision",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-03-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SOJU6902/2026-S1C-SU-CC",
- "scrapedAt": "2027-01-01T02:13:03Z",
+ "scrapedAt": "2027-01-02T02:10:45Z",
  "assessments": [
   {
    "id": "SOJU6902-2026-S1C-SU-CC-0",

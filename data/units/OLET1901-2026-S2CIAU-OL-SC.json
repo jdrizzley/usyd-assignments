@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Online",
  "location": "Sydney",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/OLET1901/2026-S2CIAU-OL-SC",
- "scrapedAt": "2027-01-01T01:35:09Z",
+ "scrapedAt": "2027-01-02T01:32:42Z",
  "assessments": [
   {
    "id": "OLET1901-2026-S2CIAU-OL-SC-0",

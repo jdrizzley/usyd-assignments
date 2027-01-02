@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal evening",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CIVL6669/2026-S2C-NE-CC",
- "scrapedAt": "2026-12-31T23:18:43Z",
+ "scrapedAt": "2027-01-01T23:16:10Z",
  "assessments": [
   {
    "id": "CIVL6669-2026-S2C-NE-CC-0",

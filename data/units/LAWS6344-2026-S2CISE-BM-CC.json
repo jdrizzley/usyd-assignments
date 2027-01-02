@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive August - September, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-09-04",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6344/2026-S2CISE-BM-CC",
- "scrapedAt": "2027-01-01T00:59:58Z",
+ "scrapedAt": "2027-01-02T00:57:26Z",
  "assessments": [
   {
    "id": "LAWS6344-2026-S2CISE-BM-CC-0",

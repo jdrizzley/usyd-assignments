@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/FMHU2000/2026-S2C-ND-CC",
- "scrapedAt": "2027-01-01T00:19:48Z",
+ "scrapedAt": "2027-01-02T00:17:17Z",
  "assessments": [
   {
    "id": "FMHU2000-2026-S2C-ND-CC-0",

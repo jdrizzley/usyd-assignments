@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January - February, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-01-30",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/SMBA6111/2026-S1CIFE-BM-CR",
- "scrapedAt": "2027-01-01T02:11:53Z",
+ "scrapedAt": "2027-01-02T02:09:32Z",
  "assessments": [
   {
    "id": "SMBA6111-2026-S1CIFE-BM-CR-0",

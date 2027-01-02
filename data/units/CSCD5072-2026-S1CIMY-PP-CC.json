@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive April - May, 2026",
  "mode": "Professional practice",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-05-01",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CSCD5072/2026-S1CIMY-PP-CC",
- "scrapedAt": "2026-12-31T23:30:17Z",
+ "scrapedAt": "2027-01-01T23:27:43Z",
  "assessments": [
   {
    "id": "CSCD5072-2026-S1CIMY-PP-CC-0",

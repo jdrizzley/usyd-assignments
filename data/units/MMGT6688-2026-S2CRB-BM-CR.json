@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2b, 2026",
  "mode": "Block mode",
  "location": "Castlereagh St, Sydney",
- "censusDate": "2026-10-02",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MMGT6688/2026-S2CRB-BM-CR",
- "scrapedAt": "2027-01-01T01:18:19Z",
+ "scrapedAt": "2027-01-02T01:15:46Z",
  "assessments": [
   {
    "id": "MMGT6688-2026-S2CRB-BM-CR-0",

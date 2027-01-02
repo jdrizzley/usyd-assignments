@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Supervision",
  "location": "Westmead, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/BIDH5002/2026-S2C-SU-WC",
- "scrapedAt": "2026-12-31T22:49:19Z",
+ "scrapedAt": "2027-01-01T22:52:51Z",
  "assessments": [
   {
    "id": "BIDH5002-2026-S2C-SU-WC-0",

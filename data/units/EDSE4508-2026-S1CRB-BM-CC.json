@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 1b, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-05-01",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/EDSE4508/2026-S1CRB-BM-CC",
- "scrapedAt": "2026-12-31T23:59:25Z",
+ "scrapedAt": "2027-01-01T23:56:50Z",
  "assessments": [
   {
    "id": "EDSE4508-2026-S1CRB-BM-CC-0",

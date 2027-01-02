@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/DESC9198/2026-S2C-BM-CC",
- "scrapedAt": "2026-12-31T23:39:18Z",
+ "scrapedAt": "2027-01-01T23:36:42Z",
  "assessments": [
   {
    "id": "DESC9198-2026-S2C-BM-CC-0",

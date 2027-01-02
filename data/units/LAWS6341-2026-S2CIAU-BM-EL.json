@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive July - August, 2026",
  "mode": "Block mode",
  "location": "England",
- "censusDate": "2026-08-07",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/LAWS6341/2026-S2CIAU-BM-EL",
- "scrapedAt": "2027-01-01T00:59:53Z",
+ "scrapedAt": "2027-01-02T00:57:21Z",
  "assessments": [
   {
    "id": "LAWS6341-2026-S2CIAU-BM-EL-0",

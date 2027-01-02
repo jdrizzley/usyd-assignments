@@ -6,9 +6,9 @@
  "sessionLabel": "Intensive January, 2026",
  "mode": "Block mode",
  "location": "Camperdown/Darlington, Sydney",
- "censusDate": "2026-01-23",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/MATH2061/2026-S1CIJA-BM-CC",
- "scrapedAt": "2027-01-01T01:05:54Z",
+ "scrapedAt": "2027-01-02T01:03:22Z",
  "assessments": [
   {
    "id": "MATH2061-2026-S1CIJA-BM-CC-0",

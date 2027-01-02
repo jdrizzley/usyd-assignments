@@ -6,9 +6,9 @@
  "sessionLabel": "Semester 2, 2026",
  "mode": "Normal day",
  "location": "Sydney",
- "censusDate": "2026-08-31",
+ "censusDate": null,
  "sourceUrl": "https://www.sydney.edu.au/units/CHMB1301/2026-S2C-ND-SC",
- "scrapedAt": "2026-12-31T23:12:10Z",
+ "scrapedAt": "2027-01-01T23:09:45Z",
  "assessments": [
   {
    "id": "CHMB1301-2026-S2C-ND-SC-0",
